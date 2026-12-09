@@ -1,0 +1,385 @@
+{
+  "restaurant": {
+    "name": "Kate 私房菜",
+    "tagline": "家常好味 · 一菜一谱",
+    "footer": "本店菜品，皆为家中灶台所出。点击菜品，可观其谱。",
+    "repo": "xukate/Kate-Kitchen",
+    "branch": "main"
+  },
+  "categories": [
+    {
+      "id": "liangcai",
+      "name": "凉菜",
+      "en": "Cold Plates",
+      "desc": "开胃小碟，先尝为快"
+    },
+    {
+      "id": "recai",
+      "name": "热菜",
+      "en": "Signature Mains",
+      "desc": "灶上功夫，大菜压桌"
+    },
+    {
+      "id": "haixian",
+      "name": "河鲜海味",
+      "en": "From the Waters",
+      "desc": "鱼虾鲜活，原汁原味"
+    },
+    {
+      "id": "tang",
+      "name": "汤羹",
+      "en": "Soups",
+      "desc": "慢火细炖，一盅清润"
+    },
+    {
+      "id": "mianfan",
+      "name": "面饭",
+      "en": "Noodles & Rice",
+      "desc": "一碗面，一碗饭，最是家常"
+    },
+    {
+      "id": "dianxin",
+      "name": "点心",
+      "en": "Dim Sum & Pastry",
+      "desc": "手作面点，蒸烤皆宜"
+    },
+    {
+      "id": "tianpin",
+      "name": "甜品",
+      "en": "Desserts",
+      "desc": "饭后一口甜"
+    },
+    {
+      "id": "xican",
+      "name": "西餐",
+      "en": "Western Kitchen",
+      "desc": "中西合璧，家宴不拘一格"
+    }
+  ],
+  "dishes": [
+    {
+      "id": "su-huangdou",
+      "name": "麻辣酥黄豆",
+      "category": "liangcai",
+      "images": [
+        "img_2759.jpg"
+      ],
+      "desc": "黄豆炸至酥脆，裹上花椒辣椒，下酒一绝"
+    },
+    {
+      "id": "quinoa-salad",
+      "name": "黑藜麦鲜果沙拉",
+      "category": "liangcai",
+      "images": [
+        "img_1427.jpg"
+      ],
+      "desc": "番茄、芒果、洋葱与罗勒，酸甜清爽"
+    },
+    {
+      "id": "tuna-tataki",
+      "name": "炙烤金枪鱼配牛油果",
+      "category": "liangcai",
+      "images": [
+        "img_3359.jpg"
+      ],
+      "desc": "芝麻裹金枪鱼，外焦里嫩，配柠檬牛油果"
+    },
+    {
+      "id": "salmon-nigiri",
+      "name": "三文鱼握寿司",
+      "category": "liangcai",
+      "images": [
+        "img_2299.jpg",
+        "img_2291.jpg"
+      ],
+      "desc": "厚切三文鱼，配盐水毛豆"
+    },
+    {
+      "id": "salmon-roll",
+      "name": "三文鱼寿司卷",
+      "category": "liangcai",
+      "images": [
+        "img_2297.jpg"
+      ],
+      "desc": "三文鱼、奶油奶酪与腌萝卜卷成一口"
+    },
+    {
+      "id": "peking-duck",
+      "name": "北京烤鸭",
+      "category": "recai",
+      "images": [
+        "img_2795.jpg",
+        "img_2775.jpg",
+        "img_2794.jpg",
+        "img_2797.jpg"
+      ],
+      "desc": "皮脆肉嫩，配荷叶饼、葱丝、黄瓜条"
+    },
+    {
+      "id": "hongshaorou",
+      "name": "红烧肉",
+      "category": "recai",
+      "images": [
+        "img_5571.jpg"
+      ],
+      "desc": "肥而不腻，入口即化，浓油赤酱"
+    },
+    {
+      "id": "honey-ribs",
+      "name": "蜜汁烤排骨",
+      "category": "recai",
+      "images": [
+        "img_2888.jpg"
+      ],
+      "desc": "蜜汁焦香，骨肉易离"
+    },
+    {
+      "id": "dapanji",
+      "name": "新疆大盘鸡",
+      "category": "recai",
+      "images": [
+        "img_2057.jpg"
+      ],
+      "desc": "鸡块土豆辣椒同烧，汤汁拌皮带面"
+    },
+    {
+      "id": "tengjiao-yu",
+      "name": "藤椒鱼片",
+      "category": "haixian",
+      "images": [
+        "img_1462.jpg"
+      ],
+      "desc": "青花椒麻香扑鼻，鱼片滑嫩"
+    },
+    {
+      "id": "steamed-fish",
+      "name": "清蒸鲈鱼",
+      "category": "haixian",
+      "images": [
+        "img_4442.jpg"
+      ],
+      "desc": "葱姜丝铺面，热油一泼，鲜到骨子里"
+    },
+    {
+      "id": "duojiao-yutou",
+      "name": "剁椒鱼头",
+      "category": "haixian",
+      "images": [
+        "img_9152.jpg"
+      ],
+      "desc": "湘菜名馔，鲜辣开胃"
+    },
+    {
+      "id": "garlic-prawns",
+      "name": "蒜蓉粉丝开背虾",
+      "category": "haixian",
+      "images": [
+        "img_3089.jpg"
+      ],
+      "desc": "金银蒜蓉，粉丝吸饱虾汁"
+    },
+    {
+      "id": "winter-melon",
+      "name": "冬瓜盅",
+      "category": "tang",
+      "images": [
+        "img_1481.jpg"
+      ],
+      "desc": "整只冬瓜作盅，火腿干贝慢炖"
+    },
+    {
+      "id": "zhajiang-mian",
+      "name": "肉末炸酱凉面",
+      "category": "mianfan",
+      "images": [
+        "img_0576.jpg"
+      ],
+      "desc": "香干肉末炸酱，配黄瓜丝胡萝卜丝"
+    },
+    {
+      "id": "beef-stew-noodles",
+      "name": "土豆炖牛肉拌面",
+      "category": "mianfan",
+      "images": [
+        "img_0732.jpg"
+      ],
+      "desc": "牛腩土豆胡萝卜炖得软烂，浇在面上"
+    },
+    {
+      "id": "youpo-mian",
+      "name": "油泼面",
+      "category": "mianfan",
+      "images": [
+        "img_1541.jpg"
+      ],
+      "desc": "宽面上铺辣子葱花，热油一泼滋啦作响"
+    },
+    {
+      "id": "hongyou-mian",
+      "name": "红油拌面",
+      "category": "mianfan",
+      "images": [
+        "img_1767.jpg"
+      ],
+      "desc": "自制红油辣子，蒜香浓郁"
+    },
+    {
+      "id": "soba-beef",
+      "name": "牛肉荞麦面",
+      "category": "mianfan",
+      "images": [
+        "img_1755.jpg"
+      ],
+      "desc": "荞麦面清爽，配牛肉片与黄瓜丝"
+    },
+    {
+      "id": "lamb-noodle-soup",
+      "name": "清炖羊肉汤面",
+      "category": "mianfan",
+      "images": [
+        "img_2186.jpg"
+      ],
+      "desc": "羊排胡萝卜清炖，汤白味鲜"
+    },
+    {
+      "id": "larou-chaomian",
+      "name": "腊肉豆角炒面",
+      "category": "mianfan",
+      "images": [
+        "img_1855.jpg"
+      ],
+      "desc": "腊味油香渗进每一根面"
+    },
+    {
+      "id": "shrimp-crispy-noodles",
+      "name": "鲜虾两面黄",
+      "category": "mianfan",
+      "images": [
+        "img_1859.jpg"
+      ],
+      "desc": "面饼两面煎黄，浇上鲜虾芡汁"
+    },
+    {
+      "id": "curry-rice",
+      "name": "红咖喱鸡肉饭",
+      "category": "mianfan",
+      "images": [
+        "img_0805.jpg"
+      ],
+      "desc": "椰浆红咖喱，配花菜番茄"
+    },
+    {
+      "id": "ribs-rice",
+      "name": "排骨南瓜焖饭",
+      "category": "mianfan",
+      "images": [
+        "img_2895.jpg"
+      ],
+      "desc": "排骨油香焖进米饭，南瓜微甜"
+    },
+    {
+      "id": "baozi",
+      "name": "手工包子馒头",
+      "category": "dianxin",
+      "images": [
+        "img_5654.jpg",
+        "img_5655.jpg"
+      ],
+      "desc": "老面发酵，鲜肉包与白馒头"
+    },
+    {
+      "id": "jiucai-hezi",
+      "name": "韭菜盒子",
+      "category": "dianxin",
+      "images": [
+        "img_0845.jpg"
+      ],
+      "desc": "韭菜鸡蛋粉丝馅，两面烙得金黄"
+    },
+    {
+      "id": "yuntui-mooncake",
+      "name": "云腿月饼",
+      "category": "dianxin",
+      "images": [
+        "img_8707.jpg"
+      ],
+      "desc": "滇式酥皮，宣威火腿馅咸甜交织"
+    },
+    {
+      "id": "snowskin-mooncake",
+      "name": "冰皮月饼",
+      "category": "dianxin",
+      "images": [
+        "img_8733.jpg",
+        "img_8708.jpg"
+      ],
+      "desc": "五彩冰皮，花模印花"
+    },
+    {
+      "id": "raisin-rolls",
+      "name": "葡萄干面包卷",
+      "category": "dianxin",
+      "images": [
+        "img_2843.jpg",
+        "img_2842.jpg",
+        "img_2848.jpg"
+      ],
+      "desc": "层层卷起，奶香与葡萄干的甜"
+    },
+    {
+      "id": "jiuniang",
+      "name": "自酿甜酒酿",
+      "category": "tianpin",
+      "images": [
+        "img_5658.jpg"
+      ],
+      "desc": "糯米加酒曲，三两天便酒香四溢"
+    },
+    {
+      "id": "tiramisu",
+      "name": "提拉米苏",
+      "category": "tianpin",
+      "images": [
+        "img_2768.jpg"
+      ],
+      "desc": "手指饼干浸咖啡，马斯卡彭层层叠"
+    },
+    {
+      "id": "lasagna",
+      "name": "意式千层面",
+      "category": "xican",
+      "images": [
+        "img_1574.jpg",
+        "img_1575.jpg"
+      ],
+      "desc": "肉酱、奶酪与面片层层烘烤"
+    },
+    {
+      "id": "creamy-seafood-pasta",
+      "name": "奶油海鲜意面",
+      "category": "xican",
+      "images": [
+        "img_1907.jpg"
+      ],
+      "desc": "虾仁牛肉配蔬菜，奶油白酱"
+    },
+    {
+      "id": "roast-turkey",
+      "name": "香草烤火鸡",
+      "category": "xican",
+      "images": [
+        "img_1430.jpg"
+      ],
+      "desc": "节日大菜，皮香肉嫩"
+    },
+    {
+      "id": "steak",
+      "name": "香煎牛排",
+      "category": "xican",
+      "images": [
+        "img_0881.jpg"
+      ],
+      "desc": "大火封煎，切面粉嫩多汁"
+    }
+  ]
+}

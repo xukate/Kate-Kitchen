@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kate 私房菜</title>
+  <meta name="description" content="Kate 私房菜 · 家常好味，一菜一谱">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;900&family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="seal" aria-hidden="true"><span>私</span><span>房</span></div>
+      <h1 id="site-name">Kate 私房菜</h1>
+      <p class="tagline" id="site-tagline">家常好味 · 一菜一谱</p>
+      <div class="rule" aria-hidden="true"><span>❖</span></div>
+    </div>
+  </header>
+
+  <nav class="cats" id="cats" aria-label="菜品分类"></nav>
+
+  <main id="menu" class="menu"></main>
+
+  <footer class="foot">
+    <p id="foot-text">本店菜品，皆为家中灶台所出。点击菜品，可观其谱。</p>
+  </footer>
+
+  <dialog id="dish" class="dish">
+    <button class="close" id="close" aria-label="关闭">×</button>
+    <div class="dish-body">
+      <figure class="dish-photo"><img id="d-img" alt=""><div class="thumbs" id="d-thumbs"></div></figure>
+      <article class="dish-text">
+        <p class="d-cat" id="d-cat"></p>
+        <h2 id="d-name"></h2>
+        <p class="d-desc" id="d-desc"></p>
+        <div class="recipe" id="d-recipe"></div>
+        <p class="edit-row"><a id="d-search" target="_blank" rel="noopener">🔍 在网上搜更多做法</a><a id="d-edit" target="_blank" rel="noopener">✎ 修改这份菜谱</a></p>
+      </article>
+    </div>
+  </dialog>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
