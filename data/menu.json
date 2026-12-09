@@ -64,7 +64,9 @@
       "images": [
         "img_2759.jpg"
       ],
-      "desc": "黄豆泡发后小火慢炸，酥到一咬就碎，再和干辣椒、花椒、花生一起炒香，越嚼越停不下来。"
+      "desc": "黄豆泡发后小火慢炸，酥到一咬就碎，再和干辣椒、花椒、花生一起炒香，越嚼越停不下来。",
+      "name_en": "Spicy Crispy Soybeans",
+      "desc_en": "Fried crunchy, tossed with chili and Sichuan pepper."
     },
     {
       "id": "quinoa-salad",
@@ -73,7 +75,9 @@
       "images": [
         "img_1427.jpg"
       ],
-      "desc": "黑藜麦拌上番茄、芒果、洋葱丁和新鲜罗勒，淋一点油醋汁，酸甜清爽，夏天最开胃。"
+      "desc": "黑藜麦拌上番茄、芒果、洋葱丁和新鲜罗勒，淋一点油醋汁，酸甜清爽，夏天最开胃。",
+      "name_en": "Black Quinoa & Fruit Salad",
+      "desc_en": "Tomato, mango, onion and basil in a light vinaigrette."
     },
     {
       "id": "tuna-tataki",
@@ -82,7 +86,9 @@
       "images": [
         "img_3359.jpg"
       ],
-      "desc": "金枪鱼外裹黑白芝麻，大火封煎到外熟里嫩，切片后和牛油果、柠檬交错摆盘，撒一把葱花。"
+      "desc": "金枪鱼外裹黑白芝麻，大火封煎到外熟里嫩，切片后和牛油果、柠檬交错摆盘，撒一把葱花。",
+      "name_en": "Sesame-Seared Tuna with Avocado",
+      "desc_en": "Seared outside, rosy inside, with lemon and avocado."
     },
     {
       "id": "salmon-nigiri",
@@ -92,7 +98,9 @@
         "img_2299.jpg",
         "img_2291.jpg"
       ],
-      "desc": "厚切三文鱼轻轻搭在醋饭团上，油润细嫩，旁边一碟盐水毛豆，清清爽爽。"
+      "desc": "厚切三文鱼轻轻搭在醋饭团上，油润细嫩，旁边一碟盐水毛豆，清清爽爽。",
+      "name_en": "Salmon Nigiri",
+      "desc_en": "Thick-cut salmon on sushi rice, with salted edamame."
     },
     {
       "id": "salmon-roll",
@@ -101,7 +109,9 @@
       "images": [
         "img_2297.jpg"
       ],
-      "desc": "紫菜卷着醋饭、三文鱼、奶油芝士和腌萝卜，切成一口一个，咸香里带点脆。"
+      "desc": "紫菜卷着醋饭、三文鱼、奶油芝士和腌萝卜，切成一口一个，咸香里带点脆。",
+      "name_en": "Salmon & Cream Cheese Roll",
+      "desc_en": "Salmon, cream cheese and pickled radish in nori."
     },
     {
       "id": "peking-duck",
@@ -113,7 +123,9 @@
         "img_2794.jpg",
         "img_2797.jpg"
       ],
-      "desc": "鸭子烤得枣红油亮，片成薄片，皮脆肉嫩，配荷叶饼、葱丝和黄瓜条卷着吃。"
+      "desc": "鸭子烤得枣红油亮，片成薄片，皮脆肉嫩，配荷叶饼、葱丝和黄瓜条卷着吃。",
+      "name_en": "Peking Duck",
+      "desc_en": "Crisp lacquered skin, wrapped in pancakes with scallion and cucumber."
     },
     {
       "id": "hongshaorou",
@@ -122,7 +134,9 @@
       "images": [
         "img_5571.jpg"
       ],
-      "desc": "五花肉炖得红亮软糯，肥而不腻，筷子一夹就颤，浇点汤汁能吃下两碗米饭。"
+      "desc": "五花肉炖得红亮软糯，肥而不腻，筷子一夹就颤，浇点汤汁能吃下两碗米饭。",
+      "name_en": "Red-Braised Pork Belly",
+      "desc_en": "Glossy, tender and melt-in-your-mouth."
     },
     {
       "id": "honey-ribs",
@@ -131,7 +145,9 @@
       "images": [
         "img_2888.jpg"
       ],
-      "desc": "排骨腌够入味再进烤箱，刷上蜂蜜烤到边缘焦香，咬一口肉就从骨头上脱下来。"
+      "desc": "排骨腌够入味再进烤箱，刷上蜂蜜烤到边缘焦香，咬一口肉就从骨头上脱下来。",
+      "name_en": "Honey-Glazed Roast Ribs",
+      "desc_en": "Sticky, caramelized, falling off the bone."
     },
     {
       "id": "dapanji",
@@ -140,7 +156,9 @@
       "images": [
         "img_2057.jpg"
       ],
-      "desc": "鸡块、土豆、青红椒一锅炖得入味，最后拌进宽宽的皮带面，汤汁才是精华。"
+      "desc": "鸡块、土豆、青红椒一锅炖得入味，最后拌进宽宽的皮带面，汤汁才是精华。",
+      "name_en": "Xinjiang Big Plate Chicken",
+      "desc_en": "Chicken, potato and peppers over wide hand-pulled noodles."
     },
     {
       "id": "tengjiao-yu",
@@ -149,7 +167,9 @@
       "images": [
         "img_1462.jpg"
       ],
-      "desc": "雪白的鱼片铺在青菜上，撒满青花椒和小米辣，热油一浇，麻香扑面而来。"
+      "desc": "雪白的鱼片铺在青菜上，撒满青花椒和小米辣，热油一浇，麻香扑面而来。",
+      "name_en": "Green Sichuan Pepper Fish",
+      "desc_en": "Silky fish slices finished with sizzling oil."
     },
     {
       "id": "steamed-fish",
@@ -158,7 +178,9 @@
       "images": [
         "img_4442.jpg"
       ],
-      "desc": "整条鱼清蒸到刚好离骨，铺满姜丝、葱丝和红椒丝，淋上豉油，鲜嫩清爽。"
+      "desc": "整条鱼清蒸到刚好离骨，铺满姜丝、葱丝和红椒丝，淋上豉油，鲜嫩清爽。",
+      "name_en": "Cantonese Steamed Fish",
+      "desc_en": "Ginger, scallion and soy, simple and fresh."
     },
     {
       "id": "duojiao-yutou",
@@ -167,7 +189,9 @@
       "images": [
         "img_9152.jpg"
       ],
-      "desc": "大鱼头对半劈开，铺满红红的剁椒蒸透，再撒葱花泼热油，鲜辣得直冒汗。"
+      "desc": "大鱼头对半劈开，铺满红红的剁椒蒸透，再撒葱花泼热油，鲜辣得直冒汗。",
+      "name_en": "Hunan Fish Head with Chopped Chili",
+      "desc_en": "Steamed under a blanket of fiery red chili."
     },
     {
       "id": "garlic-prawns",
@@ -176,7 +200,9 @@
       "images": [
         "img_3089.jpg"
       ],
-      "desc": "大虾开背摆成一圈，铺满金银蒜蓉，底下的粉丝吸饱虾汁，鲜得掉眉毛。"
+      "desc": "大虾开背摆成一圈，铺满金银蒜蓉，底下的粉丝吸饱虾汁，鲜得掉眉毛。",
+      "name_en": "Garlic Prawns with Glass Noodles",
+      "desc_en": "Butterflied prawns steamed with golden garlic."
     },
     {
       "id": "winter-melon",
@@ -185,7 +211,9 @@
       "images": [
         "img_1481.jpg"
       ],
-      "desc": "整只冬瓜当盅，里面炖着火腿、干贝和香菇，端上桌一掀盖，满屋子都是鲜味。"
+      "desc": "整只冬瓜当盅，里面炖着火腿、干贝和香菇，端上桌一掀盖，满屋子都是鲜味。",
+      "name_en": "Winter Melon Soup Pot",
+      "desc_en": "Ham, scallops and mushrooms slow-steamed in a whole melon."
     },
     {
       "id": "zhajiang-mian",
@@ -194,7 +222,9 @@
       "images": [
         "img_0576.jpg"
       ],
-      "desc": "凉面上铺着香干肉末炸酱，配一把脆脆的黄瓜丝和胡萝卜丝，拌匀了大口吃。"
+      "desc": "凉面上铺着香干肉末炸酱，配一把脆脆的黄瓜丝和胡萝卜丝，拌匀了大口吃。",
+      "name_en": "Zhajiang Noodles",
+      "desc_en": "Cold noodles with savory pork-and-tofu sauce."
     },
     {
       "id": "beef-stew-noodles",
@@ -203,7 +233,9 @@
       "images": [
         "img_0732.jpg"
       ],
-      "desc": "牛腩、土豆、胡萝卜炖得软烂入味，连汤带肉浇在面上，一碗下去浑身暖和。"
+      "desc": "牛腩、土豆、胡萝卜炖得软烂入味，连汤带肉浇在面上，一碗下去浑身暖和。",
+      "name_en": "Braised Beef & Potato Noodles",
+      "desc_en": "Tender beef stew ladled over noodles."
     },
     {
       "id": "youpo-mian",
@@ -212,7 +244,9 @@
       "images": [
         "img_1541.jpg"
       ],
-      "desc": "手扯的宽面铺上辣椒面、蒜末和葱花，一勺热油泼下去滋啦作响，香气四溢。"
+      "desc": "手扯的宽面铺上辣椒面、蒜末和葱花，一勺热油泼下去滋啦作响，香气四溢。",
+      "name_en": "Hot Oil Biangbiang Noodles",
+      "desc_en": "Wide noodles with chili, garlic and sizzling oil."
     },
     {
       "id": "hongyou-mian",
@@ -221,7 +255,9 @@
       "images": [
         "img_1767.jpg"
       ],
-      "desc": "细面拌上自家熬的红油辣子和蒜末，红亮油润，简单一碗却最见功夫。"
+      "desc": "细面拌上自家熬的红油辣子和蒜末，红亮油润，简单一碗却最见功夫。",
+      "name_en": "Chili Oil Noodles",
+      "desc_en": "Homemade chili oil and garlic, simple and bold."
     },
     {
       "id": "soba-beef",
@@ -230,7 +266,9 @@
       "images": [
         "img_1755.jpg"
       ],
-      "desc": "荞麦面配着嫩牛肉片、黄瓜丝和胡萝卜，汤底清淡，吃起来清爽不腻。"
+      "desc": "荞麦面配着嫩牛肉片、黄瓜丝和胡萝卜，汤底清淡，吃起来清爽不腻。",
+      "name_en": "Beef Soba",
+      "desc_en": "Buckwheat noodles with beef and cucumber."
     },
     {
       "id": "lamb-noodle-soup",
@@ -239,7 +277,9 @@
       "images": [
         "img_2186.jpg"
       ],
-      "desc": "羊排和胡萝卜清炖到汤色奶白，下一把面条，撒上葱花，喝一口鲜到心里。"
+      "desc": "羊排和胡萝卜清炖到汤色奶白，下一把面条，撒上葱花，喝一口鲜到心里。",
+      "name_en": "Lamb Noodle Soup",
+      "desc_en": "Milky lamb broth with carrots and noodles."
     },
     {
       "id": "larou-chaomian",
@@ -248,7 +288,9 @@
       "images": [
         "img_1855.jpg"
       ],
-      "desc": "腊肉煸出油来，和豆角、面条一起大火翻炒，每一根面都裹着腊味的油香。"
+      "desc": "腊肉煸出油来，和豆角、面条一起大火翻炒，每一根面都裹着腊味的油香。",
+      "name_en": "Cured Pork Chow Mein",
+      "desc_en": "Stir-fried with green beans and smoky cured pork."
     },
     {
       "id": "shrimp-crispy-noodles",
@@ -257,7 +299,9 @@
       "images": [
         "img_1859.jpg"
       ],
-      "desc": "细面先煎得两面金黄酥脆，再浇上虾仁和青菜的浓芡，配一把香菜上桌。"
+      "desc": "细面先煎得两面金黄酥脆，再浇上虾仁和青菜的浓芡，配一把香菜上桌。",
+      "name_en": "Crispy Noodles with Shrimp",
+      "desc_en": "Pan-fried noodle cake topped with shrimp gravy."
     },
     {
       "id": "curry-rice",
@@ -266,7 +310,9 @@
       "images": [
         "img_0805.jpg"
       ],
-      "desc": "椰浆红咖喱煮着鸡肉、花菜和红椒，浓浓地浇在白米饭上，微辣带甜。"
+      "desc": "椰浆红咖喱煮着鸡肉、花菜和红椒，浓浓地浇在白米饭上，微辣带甜。",
+      "name_en": "Thai Red Curry Chicken",
+      "desc_en": "Coconut curry with cauliflower over rice."
     },
     {
       "id": "ribs-rice",
@@ -275,7 +321,9 @@
       "images": [
         "img_2895.jpg"
       ],
-      "desc": "排骨煎香后和米饭、南瓜一起焖熟，米粒吸饱了酱汁，筷子一夹就是一大块肉。"
+      "desc": "排骨煎香后和米饭、南瓜一起焖熟，米粒吸饱了酱汁，筷子一夹就是一大块肉。",
+      "name_en": "Pork Rib & Pumpkin Rice",
+      "desc_en": "Ribs and pumpkin cooked right into the rice."
     },
     {
       "id": "baozi",
@@ -285,7 +333,9 @@
         "img_5654.jpg",
         "img_5655.jpg"
       ],
-      "desc": "老面发的包子和馒头，一锅蒸出来白白胖胖，褶子捏得整整齐齐，趁热最好吃。"
+      "desc": "老面发的包子和馒头，一锅蒸出来白白胖胖，褶子捏得整整齐齐，趁热最好吃。",
+      "name_en": "Steamed Buns",
+      "desc_en": "Handmade pork buns and plain mantou."
     },
     {
       "id": "jiucai-hezi",
@@ -294,7 +344,9 @@
       "images": [
         "img_0845.jpg"
       ],
-      "desc": "半月形的盒子里包着韭菜鸡蛋粉丝馅，两面烙得金黄微焦，一盘五个刚刚好。"
+      "desc": "半月形的盒子里包着韭菜鸡蛋粉丝馅，两面烙得金黄微焦，一盘五个刚刚好。",
+      "name_en": "Chive Pockets",
+      "desc_en": "Pan-fried half-moons filled with chive, egg and glass noodles."
     },
     {
       "id": "yuntui-mooncake",
@@ -303,7 +355,9 @@
       "images": [
         "img_8707.jpg"
       ],
-      "desc": "滇式酥皮月饼，掰开是满满的宣威火腿馅，咸中带甜，顶上还点着一抹红。"
+      "desc": "滇式酥皮月饼，掰开是满满的宣威火腿馅，咸中带甜，顶上还点着一抹红。",
+      "name_en": "Yunnan Ham Mooncakes",
+      "desc_en": "Flaky pastry, sweet-savory ham filling."
     },
     {
       "id": "snowskin-mooncake",
@@ -313,7 +367,9 @@
         "img_8733.jpg",
         "img_8708.jpg"
       ],
-      "desc": "冰皮揉进紫薯、南瓜、抹茶的颜色，压出花朵纹样，冰冰凉凉，好看又好吃。"
+      "desc": "冰皮揉进紫薯、南瓜、抹茶的颜色，压出花朵纹样，冰冰凉凉，好看又好吃。",
+      "name_en": "Snow Skin Mooncakes",
+      "desc_en": "Pastel, chilled and flower-pressed."
     },
     {
       "id": "raisin-rolls",
@@ -324,7 +380,9 @@
         "img_2842.jpg",
         "img_2848.jpg"
       ],
-      "desc": "面团卷成漂亮的螺旋，烤得金黄松软，一层层撕开，里面藏着酸甜的葡萄干。"
+      "desc": "面团卷成漂亮的螺旋，烤得金黄松软，一层层撕开，里面藏着酸甜的葡萄干。",
+      "name_en": "Raisin Swirl Buns",
+      "desc_en": "Soft golden spirals studded with raisins."
     },
     {
       "id": "jiuniang",
@@ -333,7 +391,9 @@
       "images": [
         "img_5658.jpg"
       ],
-      "desc": "糯米拌上酒曲，静静发酵两三天，开盖就是清甜的酒香，直接吃或煮圆子都好。"
+      "desc": "糯米拌上酒曲，静静发酵两三天，开盖就是清甜的酒香，直接吃或煮圆子都好。",
+      "name_en": "Sweet Fermented Rice",
+      "desc_en": "Homemade jiuniang, lightly boozy and sweet."
     },
     {
       "id": "tiramisu",
@@ -342,7 +402,9 @@
       "images": [
         "img_2768.jpg"
       ],
-      "desc": "手指饼干浸过浓咖啡，夹着顺滑的马斯卡彭奶油，撒满可可粉，冷藏后切一块。"
+      "desc": "手指饼干浸过浓咖啡，夹着顺滑的马斯卡彭奶油，撒满可可粉，冷藏后切一块。",
+      "name_en": "Tiramisu",
+      "desc_en": "Espresso-soaked ladyfingers, mascarpone, cocoa."
     },
     {
       "id": "lasagna",
@@ -352,7 +414,9 @@
         "img_1574.jpg",
         "img_1575.jpg"
       ],
-      "desc": "番茄肉酱和面片层层叠叠，表面铺满融化的马苏里拉，烤到焦黄冒泡上桌。"
+      "desc": "番茄肉酱和面片层层叠叠，表面铺满融化的马苏里拉，烤到焦黄冒泡上桌。",
+      "name_en": "Lasagna",
+      "desc_en": "Meat sauce, pasta and bubbling mozzarella."
     },
     {
       "id": "creamy-seafood-pasta",
@@ -361,7 +425,9 @@
       "images": [
         "img_1907.jpg"
       ],
-      "desc": "虾仁、牛肉和蔬菜裹着浓浓的奶油白酱，和波浪面拌在一起，奶香十足。"
+      "desc": "虾仁、牛肉和蔬菜裹着浓浓的奶油白酱，和波浪面拌在一起，奶香十足。",
+      "name_en": "Creamy Shrimp & Beef Pasta",
+      "desc_en": "Tossed in a rich cream sauce."
     },
     {
       "id": "roast-turkey",
@@ -370,7 +436,9 @@
       "images": [
         "img_1430.jpg"
       ],
-      "desc": "整只火鸡抹上香草黄油慢慢烤，外皮金黄油亮，切开肉还是嫩嫩的，过节必备。"
+      "desc": "整只火鸡抹上香草黄油慢慢烤，外皮金黄油亮，切开肉还是嫩嫩的，过节必备。",
+      "name_en": "Herb Roast Turkey",
+      "desc_en": "Golden skin, juicy meat, holiday classic."
     },
     {
       "id": "steak",
@@ -379,7 +447,9 @@
       "images": [
         "img_0881.jpg"
       ],
-      "desc": "厚切牛排大火煎出焦壳，再用黄油香草淋几遍，切开里面粉嫩多汁。"
+      "desc": "厚切牛排大火煎出焦壳，再用黄油香草淋几遍，切开里面粉嫩多汁。",
+      "name_en": "Pan-Seared Steak",
+      "desc_en": "Butter-basted crust, pink and juicy inside."
     }
   ]
 }

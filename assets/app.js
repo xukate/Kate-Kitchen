@@ -73,7 +73,7 @@
               <div class="ph">${d.images && d.images[0]
                 ? `<img src="images/${d.images[0]}" alt="${esc(d.name)}" loading="lazy">`
                 : `<span class="noimg">${esc(d.name[0])}</span>`}</div>
-              <div class="meta"><h3>${esc(d.name)}</h3>${d.desc ? `<p>${esc(d.desc)}</p>` : ""}</div>
+              <div class="meta"><h3>${esc(d.name)}${d.name_en ? ` <small class="en">${esc(d.name_en)}</small>` : ""}</h3>${d.desc ? `<p>${esc(d.desc)}</p>` : ""}${d.desc_en ? `<p class="en">${esc(d.desc_en)}</p>` : ""}</div>
             </button>`).join("")}
         </div>
       </section>`).join("") || `<p class="empty">菜单还在准备中……</p>`;
@@ -104,6 +104,8 @@
     $("#d-cat").textContent = cat ? cat.name : "";
     $("#d-name").textContent = d.name;
     $("#d-desc").textContent = d.desc || "";
+    $("#d-en").textContent = d.name_en || "";
+    $("#d-desc-en").textContent = d.desc_en || "";
     const img = $("#d-img");
     const imgs = d.images || [];
     img.src = imgs[0] ? "images/" + imgs[0] : "";

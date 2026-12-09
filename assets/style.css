@@ -236,3 +236,20 @@ body {
 @media (max-width: 720px) {
   .card p { display: block; font-size: 12.5px; }
 }
+
+/* 修正：竖版照片也完整显示（之前高度没撑满导致被裁） */
+.card .ph { position: relative; padding: 0; }
+.card .ph img {
+  position: absolute; inset: 10px;
+  width: calc(100% - 20px); height: calc(100% - 20px);
+  object-fit: contain;
+}
+@media (max-width: 720px) { .card .ph img { inset: 6px; width: calc(100% - 12px); height: calc(100% - 12px); } }
+
+/* 英文小字 */
+.en-font, .card small.en, .card p.en, .d-en, .d-desc.en { font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif; }
+.card h3 small.en { display: block; font-size: 13px; font-weight: 400; font-style: italic; letter-spacing: .02em; color: var(--gold); margin-top: 2px; }
+.card p.en { font-size: 13px; font-style: italic; color: #8a7d70; margin-top: 2px; }
+.d-en { margin: -4px 0 10px; font-style: italic; color: var(--gold); font-size: 17px; }
+.d-desc.en { font-style: italic; font-size: 15px; margin-top: -12px; }
+.card p.en { font-size: 14px; color: #7a6d60; }
