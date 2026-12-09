@@ -222,3 +222,14 @@ body {
 .edit-row { display: flex; flex-wrap: wrap; gap: 8px 22px; }
 .edit-row a[hidden] { display: none; }
 .close:focus:not(:focus-visible) { outline: none; }
+
+/* 显示整张照片，不裁剪 */
+.card .ph { aspect-ratio: 1 / 1; padding: 10px; background: #efe6d4; }
+.card img { object-fit: contain; }
+.card:hover img { transform: scale(1.03); }
+.dish-photo { display: flex; align-items: center; justify-content: center; background: #2a2420; }
+.dish-photo img { width: 100%; height: auto; max-height: 90vh; object-fit: contain; }
+@media (max-width: 720px) {
+  .dish-photo img { max-height: 42vh; }
+  .card .ph { padding: 6px; }
+}
