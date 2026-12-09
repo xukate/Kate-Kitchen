@@ -233,3 +233,6 @@ body {
   .dish-photo img { max-height: 42vh; }
   .card .ph { padding: 6px; }
 }
+@media (max-width: 720px) {
+  .card p { display: block; font-size: 12.5px; }
+}
